@@ -1,0 +1,80 @@
+* {
+     box-sizing: border-box;
+}
+*:before, *:after {
+     box-sizing: inherit;
+
+}
+.container{
+    width: 56rem;
+    margin: 3rem auto;
+}
+header{
+    border-bottom: 1px dotted #bbbbbb;
+    /* width: 25rem; */
+    margin-bottom: 4rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 50px;
+    align-items: center;
+}
+
+.goals{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+
+}
+
+.goals_pic, .goals_text{
+    /* width: 50%; */
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border: 2px solid blue;
+
+}
+.goals_pic img, .food_pic img{
+    max-width: 100%;
+}
+
+section{
+    margin-bottom: 3rem;
+}
+
+.stephen_curry{
+    border-radius: 80px;
+    border: 2px dotted blue
+
+}
+
+header{
+    position: sticky;
+    top: -15px;
+    padding-top: 15px;
+    opacity: 1;
+    background-color: white;
+
+}
+
+.food_pic, .food_list{
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border: 2px solid blue;
+ 
+}
+
+.foods{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid blue;
+    
+}
